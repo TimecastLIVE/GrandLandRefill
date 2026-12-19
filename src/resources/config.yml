@@ -1,0 +1,24 @@
+# Require the 'grandlandrefill.use' LuckPerms node so access can be granted per rank
+require-permission: true
+
+# Default toggle state for eligible players who haven't run /autorefill yet
+default-enabled: true
+
+# Refill main hand and/or off-hand when a stack runs out
+refill-main-hand: true
+refill-off-hand: true
+
+# Automatically swap in a matching replacement tool/shield from inventory when one breaks
+refill-broken-tools: true
+
+# Pull replacement stacks only from main inventory (slots 9-35) by default so your hotbar stays untouched
+pull-from-hotbar: false
+
+# Subtle audio feedback when a hand stack is refilled
+play-sound: true
+sound-volume: 0.25
+sound-pitch: 1.4
+
+# Material names that should never be auto-refilled (e.g. TOTEM_OF_UNDYING)
+blacklist:
+  - TOTEM_OF_UNDYING

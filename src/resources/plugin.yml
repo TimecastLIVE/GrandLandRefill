@@ -1,0 +1,17 @@
+name: GrandLandRefill
+version: 1.0.0
+main: com.grandland.refill.GrandLandRefillPlugin
+api-version: '1.21'
+description: Automatically refills depleted main-hand and off-hand stacks (and optionally broken tools) from inventory
+author: GrandLand
+commands:
+  autorefill:
+    description: Toggle automatic hand stack refill on or off
+    usage: /autorefill [on|off|status|reload]
+permissions:
+  grandlandrefill.use:
+    description: Use automatic hand stack refill and /autorefill
+    default: true
+  grandlandrefill.admin:
+    description: Reload GrandLandRefill configuration
+    default: op
